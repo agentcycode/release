@@ -1,5 +1,5 @@
 {
-  "version": "1.2.99",
-  "notes": "The Lite auto-decision menu now has an Enable auto-decision switch (on by default). Turning it off stops next-step suggestions, the same as turning off the setting in the full edition.",
+  "version": "1.3.0",
+  "notes": "Lite now shows the mode tabs at the top by default. The auto-decision menu is renamed to auto-reply, and its default level is now Low (the most economical); Ultra stays available as the recommended option.",
   "url": "https://github.com/agentcycode/release"
 }
