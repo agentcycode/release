@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
-  "notes": "Lite now shows the mode tabs at the top by default. The auto-decision menu is renamed to auto-reply, and its default level is now Low (the most economical); Ultra stays available as the recommended option.",
+  "version": "1.3.34",
+  "notes": "AgentcyCode now learns your working habits for each project after a context compaction and remembers them across sessions, so the assistant adapts to how you like to work. You can toggle this anytime under Settings. This release also hardens that profile so an interrupted analysis can never corrupt it.",
   "url": "https://github.com/agentcycode/release"
 }
