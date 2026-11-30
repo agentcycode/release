@@ -1,5 +1,5 @@
 {
-  "version": "1.3.48",
-  "notes": "Fixes the sign-in prompt so it shows in your interface language instead of always in Chinese. Also includes the inline question UI and the permission Auto-grant default from recent updates.",
+  "version": "1.3.49",
+  "notes": "More sidecar error messages (sign-in, session expired, wallet/trade network and version checks) now follow your interface language instead of appearing in Chinese.",
   "url": "https://github.com/agentcycode/release"
 }
