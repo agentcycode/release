@@ -1,5 +1,5 @@
 {
-  "version": "1.3.36",
-  "notes": "AgentcyCode now learns your working habits for each project after a context compaction and remembers them across sessions, so the assistant adapts to how you like to work — toggle it anytime under Settings. This release also tidies up the sign-in prompts and keeps each project's profile safe from interrupted analyses.",
+  "version": "1.3.42",
+  "notes": "Working Habits is now its own section in Settings, with a frequency control so you decide how often AgentcyCode learns from your sessions. This release also makes that per-project profile more reliable — it reads your project memory to avoid repeating what you've already set, and handles interrupted or empty analyses gracefully.",
   "url": "https://github.com/agentcycode/release"
 }
