@@ -1,5 +1,5 @@
 {
-  "version": "1.3.49",
-  "notes": "More sidecar error messages (sign-in, session expired, wallet/trade network and version checks) now follow your interface language instead of appearing in Chinese.",
+  "version": "1.3.50",
+  "notes": "Small UI refinement: the inline question card is now narrower and easier to scan.",
   "url": "https://github.com/agentcycode/release"
 }
