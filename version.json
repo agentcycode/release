@@ -1,5 +1,6 @@
 {
-  "version": "1.3.63",
-  "notes": "New chats now always start in the default Agency mode, plus several refinements to the mode and decision-level menus and the inline permission card.",
+  "version": "1.3.64",
+  "notes": "The working-habits analysis now runs after every compaction by default, so the AI picks up how you work sooner."
+,
   "url": "https://github.com/agentcycode/release"
 }
