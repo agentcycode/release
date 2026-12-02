@@ -1,6 +1,6 @@
 {
-  "version": "1.3.64",
-  "notes": "The working-habits analysis now runs after every compaction by default, so the AI picks up how you work sooner."
+  "version": "1.3.67",
+  "notes": "Scheduled tasks now carry recent conversation history by default (choose how many turns, or full), so follow-up runs keep context."
 ,
   "url": "https://github.com/agentcycode/release"
 }
