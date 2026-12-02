@@ -1,5 +1,5 @@
 {
-  "version": "1.3.58",
-  "notes": "Refinements to the inline permission card: long commands now stay within a bounded, scrollable area with the action buttons always reachable.",
+  "version": "1.3.63",
+  "notes": "New chats now always start in the default Agency mode, plus several refinements to the mode and decision-level menus and the inline permission card.",
   "url": "https://github.com/agentcycode/release"
 }
