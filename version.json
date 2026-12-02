@@ -1,5 +1,5 @@
 {
-  "version": "1.3.55",
-  "notes": "The transfer confirmation now appears inline in the conversation, matching the style of the clarifying-question card.",
+  "version": "1.3.56",
+  "notes": "Permission prompts now appear inline in the conversation, matching the clarifying-question and transfer-confirmation cards.",
   "url": "https://github.com/agentcycode/release"
 }
