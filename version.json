@@ -1,5 +1,5 @@
 {
-  "version": "1.3.56",
-  "notes": "Permission prompts now appear inline in the conversation, matching the clarifying-question and transfer-confirmation cards.",
+  "version": "1.3.58",
+  "notes": "Refinements to the inline permission card: long commands now stay within a bounded, scrollable area with the action buttons always reachable.",
   "url": "https://github.com/agentcycode/release"
 }
