@@ -1,5 +1,5 @@
 {
-  "version": "1.3.69",
-  "notes": "Run long tasks in the background: the assistant can now kick off installs, builds, or local servers without blocking your chat, stream their progress on demand, and stop them anytime.",
+  "version": "1.3.83",
+  "notes": "Orchestrate work across sessions: spin up persistent child sessions, message them, and gather their replies while they run in parallel — children stay nested under the parent in the sidebar and survive restarts. Plus one-click restore for archived or deleted sessions in the Storage panel, and sidebar menu refinements.",
   "url": "https://github.com/agentcycode/release"
 }
