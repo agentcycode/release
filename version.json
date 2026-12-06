@@ -1,5 +1,5 @@
 {
-  "version": "1.3.84",
-  "notes": "Session right-click menu: archive or delete a session directly from the ⋮ menu, each with a confirmation dialog. Renamed \"User messages\" to \"Messages\", tidied the project and session menu labels, and aligned the menu fonts for a cleaner, more consistent look.",
+  "version": "1.3.85",
+  "notes": "Rename a session more easily: the option now reads \"Rename\" in both the session's ⋮ menu and its top-right menu, and picking it from the sidebar lets you edit the name right in place. Also tidied the session menu labels and spacing.",
   "url": "https://github.com/agentcycode/release"
 }
