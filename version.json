@@ -1,5 +1,5 @@
 {
-  "version": "1.3.85",
-  "notes": "Rename a session more easily: the option now reads \"Rename\" in both the session's ⋮ menu and its top-right menu, and picking it from the sidebar lets you edit the name right in place. Also tidied the session menu labels and spacing.",
+  "version": "1.3.88",
+  "notes": "Background work now continues on its own. When a background job or a child session finishes, this session picks up again automatically — even if its turn had already ended — and keeps going in the same mode, so orchestrated and long-running tasks no longer stall waiting for you to come back.",
   "url": "https://github.com/agentcycode/release"
 }
