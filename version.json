@@ -1,5 +1,5 @@
 {
-  "version": "1.3.88",
-  "notes": "Background work now continues on its own. When a background job or a child session finishes, this session picks up again automatically — even if its turn had already ended — and keeps going in the same mode, so orchestrated and long-running tasks no longer stall waiting for you to come back.",
+  "version": "1.3.98",
+  "notes": "Background tasks and child sessions are now more resilient across restarts. A background job keeps running even if you quit and reopen the app, and an interrupted child session resumes its turn on its own after a restart and reports its real result back — no manual re-send. The app warns before closing while background tasks are still running, and won't let you delete or archive a session that has one. A new Settings -> Session Orchestration option lets you tune the restart wake delay.",
   "url": "https://github.com/agentcycode/release"
 }
