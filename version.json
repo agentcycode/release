@@ -1,5 +1,5 @@
 {
-  "version": "1.3.99",
-  "notes": "This release adds finer control over the background and session-orchestration features. You can now set how many background jobs a single session may run at once (Settings -> General), and toggle whether interrupted child sessions auto-resume after an app restart (Settings -> Orchestration). The orchestration settings tab is now simply named 'Orchestration', and the Lite edition gets a cleaner bottom bar and a tidied account menu.",
+  "version": "1.5.0",
+  "notes": "This release improves the reliability of sign-in and hosted-model connections for a smoother, more stable experience. It also fixes an issue where your account avatar could fail to load after signing in. We recommend updating to stay on the latest, most reliable connection path.",
   "url": "https://github.com/agentcycode/release"
 }
