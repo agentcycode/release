@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "notes": "This release improves the reliability of sign-in and hosted-model connections for a smoother, more stable experience. It also fixes an issue where your account avatar could fail to load after signing in. We recommend updating to stay on the latest, most reliable connection path.",
+  "version": "1.5.5",
+  "notes": "This release makes background work more reliable: when a child session or a background task finishes while the app is busy, its completion is now surfaced as soon as the current turn ends, instead of being missed. It also includes stability fixes for scheduled tasks and session orchestration. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
