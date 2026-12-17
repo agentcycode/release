@@ -1,5 +1,5 @@
 {
-  "version": "1.5.5",
-  "notes": "This release makes background work more reliable: when a child session or a background task finishes while the app is busy, its completion is now surfaced as soon as the current turn ends, instead of being missed. It also includes stability fixes for scheduled tasks and session orchestration. We recommend updating to stay current.",
+  "version": "1.5.7",
+  "notes": "This release restores clickable subagent links in the Lite edition, so you can open a subagent's session directly from its row. It also refines the per-project working-habits profile so automated subagent sessions no longer skew it. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
