@@ -1,5 +1,5 @@
 {
-  "version": "1.6.7",
-  "notes": "This release reorganizes the activity view when reasoning summaries are turned off (now the default): your to-do list stays pinned and fully visible, the other operations collapse into a single line with a Show all steps toggle, and the to-do card no longer flickers while it updates. It also hides broken image placeholders in the conversation. We recommend updating to stay current.",
+  "version": "1.6.8",
+  "notes": "This release polishes the activity view when reasoning summaries are turned off (now the default): your to-do list and answered questions stay pinned and fully visible, other operations collapse into a single line with a Show all steps toggle, and the view no longer flickers while updating. It also hides broken image placeholders in the conversation. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
