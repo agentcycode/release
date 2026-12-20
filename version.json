@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
-  "notes": "This release makes new chats smarter from the very first message: the assistant now automatically analyzes your request and, for multi-step work, lays out a to-do list and can run independent subtasks in parallel as separate sub-sessions. Core skills also load reliably on their own, without being blocked by an expired login. We recommend updating to stay current.",
+  "version": "1.7.1",
+  "notes": "This release fixes a bug where opening another project could interrupt work that was still running in your other open projects. Your in-progress tasks now keep running when you open or switch to a different project. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
