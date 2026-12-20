@@ -1,5 +1,5 @@
 {
-  "version": "1.6.8",
-  "notes": "This release polishes the activity view when reasoning summaries are turned off (now the default): your to-do list and answered questions stay pinned and fully visible, other operations collapse into a single line with a Show all steps toggle, and the view no longer flickers while updating. It also hides broken image placeholders in the conversation. We recommend updating to stay current.",
+  "version": "1.7.0",
+  "notes": "This release makes new chats smarter from the very first message: the assistant now automatically analyzes your request and, for multi-step work, lays out a to-do list and can run independent subtasks in parallel as separate sub-sessions. Core skills also load reliably on their own, without being blocked by an expired login. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
