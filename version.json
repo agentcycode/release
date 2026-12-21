@@ -1,5 +1,5 @@
 {
-  "version": "1.7.1",
-  "notes": "This release fixes a bug where opening another project could interrupt work that was still running in your other open projects. Your in-progress tasks now keep running when you open or switch to a different project. We recommend updating to stay current.",
+  "version": "1.7.4",
+  "notes": "This update fixes a rare crash that could happen when opening a new project while a task was still running. It also keeps browser screenshots visible in their natural place when AI reasoning summaries are collapsed. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
