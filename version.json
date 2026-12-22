@@ -1,5 +1,5 @@
 {
-  "version": "1.7.4",
-  "notes": "This update fixes a rare crash that could happen when opening a new project while a task was still running. It also keeps browser screenshots visible in their natural place when AI reasoning summaries are collapsed. We recommend updating to stay current.",
+  "version": "1.7.7",
+  "notes": "This update refines the in-progress view: command, tool, and reasoning steps now show a running indicator, and the status beside the activity dot is clearer. Reasoning summaries are shown by default again, and the to-do checklist now updates the moment each item finishes instead of in batches. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
