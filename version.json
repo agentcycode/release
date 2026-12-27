@@ -1,5 +1,5 @@
 {
-  "version": "1.7.46",
-  "notes": "This update makes Desktop control (computer use) far more capable and reliable: the agent now drives apps through the accessibility tree first — no vision key required — on macOS, Windows and Linux, sequences multi‑app tasks, and reads on‑screen results directly. It also fixes sessions that occasionally got stuck loading, adds an account menu that shows your token balance, and includes a number of stability improvements. We recommend updating to stay current.",
+  "version": "1.7.68",
+  "notes": "This release focuses on stability and performance under heavy use. It fixes crashes, freezes, and unexpected exits that could occur during long or multi-session (orchestration) work, significantly reduces memory usage, and makes switching between large sessions noticeably faster. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
