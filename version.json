@@ -1,5 +1,5 @@
 {
-  "version": "1.7.68",
-  "notes": "This release focuses on stability and performance under heavy use. It fixes crashes, freezes, and unexpected exits that could occur during long or multi-session (orchestration) work, significantly reduces memory usage, and makes switching between large sessions noticeably faster. We recommend updating to stay current.",
+  "version": "1.7.69",
+  "notes": "This release improves stability and performance under heavy use. It fixes crashes and freezes during long or multi-session (orchestration) work — including a crash triggered by very large command output — reduces memory usage, and makes switching between large sessions noticeably faster. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
