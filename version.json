@@ -1,5 +1,5 @@
 {
-  "version": "1.7.71",
-  "notes": "This release further improves stability during long or multi-session (orchestration) work. It fixes a crash that could occur when an automatic follow-up on one session overlapped with another session still working, on top of earlier memory and large-output fixes. We recommend updating to stay current.",
+  "version": "1.7.77",
+  "notes": "This update adds guided prompt examples on the new-session screen to help you orchestrate multi-session projects, plus stability and log-noise cleanups. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
