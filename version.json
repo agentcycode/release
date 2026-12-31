@@ -1,5 +1,5 @@
 {
-  "version": "1.7.83",
-  "notes": "This update restores the session's right-side panel (code review + file tree) with a header toggle, adds a one-click button to open the built-in terminal, and expands the new-session prompt examples for orchestrating multi-session projects. We recommend updating to stay current.",
+  "version": "1.8.0",
+  "notes": "This update adds an orchestration setting that limits how many recent history turns child sessions carry (lighter memory on long runs), fixes the inline comment button on macOS, shows clear messages when settings can't be changed while a task is running, and adds feedback when the built-in AgentcyCode provider is being added. We recommend updating to stay current.",
   "url": "https://github.com/agentcycode/release"
 }
